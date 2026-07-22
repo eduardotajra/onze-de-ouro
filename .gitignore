@@ -1,0 +1,22 @@
+node_modules
+dist
+*.local
+.DS_Store
+
+# ---------------------------------------------------------------------------
+# Dados de terceiros NUNCA entram no repositorio.
+#
+# O projeto roda com a base ficticia propria (src/themes/football/
+# data.fictional.ts). Bases construidas a partir de fontes externas, ou que
+# contenham nomes de pessoas reais, ficam apenas na maquina de quem gerou.
+# ---------------------------------------------------------------------------
+
+# CSVs baixados de fontes externas (bases derivadas de FIFA / EA FC)
+data-src/
+
+# Qualquer dataset local gerado a partir deles, ou com nomes reais
+src/themes/**/*.local.ts
+
+# Material de referencia (capturas de sites de terceiros, CSS baixado)
+reference/
+_live_assets/
